@@ -1,3 +1,4 @@
+// funciones
 $(document).ready(function(){
     
     (function($) {
